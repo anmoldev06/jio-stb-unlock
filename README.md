@@ -11,9 +11,10 @@
   [![Device](https://img.shields.io/badge/Device-JHSD200%20v3%20%7C%20franklin-0B7285?style=for-the-badge&logo=android&logoColor=white)](#compatibility)
   [![Verified firmware](https://img.shields.io/badge/Verified%20firmware-11.3.24-2B8A3E?style=for-the-badge)](#compatibility)
   [![ADB](https://img.shields.io/badge/ADB-Wi--Fi%20%3A5555-3B5BDB?style=for-the-badge)](#quick-start)
+  [![Release](https://img.shields.io/badge/Release-v1.0.0-0070F3?style=for-the-badge)](https://github.com/anmoldev06/jio-stb-unlock/releases/latest)
   [![License](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](LICENSE)
 
-  [**Quick Start**](#quick-start) • [**Unlock Guide**](docs/UNLOCK-GUIDE.md) • [**ADB & Sideloading**](docs/SIDELOAD-AND-ADB.md) • [**Debloat Lists**](debloat/) • [**CleanYourTV**](docs/CLEANYOURTV.md) • [**Troubleshooting**](docs/TROUBLESHOOTING.md) • [**Restore**](docs/RESTORE.md)
+  [**Quick Start**](#quick-start) • [**Release Bundle**](https://github.com/anmoldev06/jio-stb-unlock/releases/latest) • [**Unlock Guide**](docs/UNLOCK-GUIDE.md) • [**ADB & Sideloading**](docs/SIDELOAD-AND-ADB.md) • [**Debloat Lists**](debloat/) • [**CleanYourTV**](docs/CLEANYOURTV.md) • [**Troubleshooting**](docs/TROUBLESHOOTING.md) • [**Restore**](docs/RESTORE.md)
 
 </div>
 
@@ -147,6 +148,17 @@ jio-stb-unlock/
 ```
 
 **Tech stack:** Markdown documentation; Android Debug Bridge (ADB); Android 11 `pm` / `am` / `settings` shell tools; FerroSTB (Rust/Slint desktop unlocker, upstream, AGPL‑3.0); CleanYourTV (Android/Java + Gradle launcher, upstream, MIT); optional Shevery/Shizuku for shell-level privileged tools. This repo has nothing to compile.
+
+<a name="release"></a>
+## 📦 Release Bundle
+
+Prefer an offline copy? Download the [latest release](https://github.com/anmoldev06/jio-stb-unlock/releases/latest). The current release includes:
+
+- `jio-stb-unlock-v1.0.0.zip` — README, docs, sanitized debloat lists and scripts
+- `full-clean.sh` — standalone Android 11 cleanup script
+- `SHA256SUMS.txt` — SHA-256 checksums for the release assets
+
+No APKs, firmware, certificates or personal device data are included. Releases are documentation bundles, not app binaries. For APKs, use official app sources or the upstream projects.
 
 <a name="troubleshooting"></a>
 ## 🧯 Troubleshooting
