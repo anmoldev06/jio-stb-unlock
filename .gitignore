@@ -1,0 +1,53 @@
+# Keep private/local data, binaries and secrets out of the public repo.
+.env
+.env.*
+*.log
+*.bak
+*.tmp
+
+# Device binaries, APKs and archives must be linked from official sources, not committed.
+*.apk
+*.apk.*
+*.xapk
+*.apkm
+*.apks
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Local backups, dumps and captures can contain LAN IPs, SSIDs, serials and tokens.
+pc-info/
+backup-*/
+restore-records/
+screenshots/
+local/
+work/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+
+# Keys and credentials.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+
+# Tooling noise.
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+.venv/
+.gradle/
+build/

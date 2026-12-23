@@ -1,0 +1,24 @@
+# Jio STB (JHSD200 v3 / JioOS 2.0 / Android 11) — ads, telemetry and background extras
+# Verified on STB-JHSD200-11.3.24. Review first; disable only, never uninstall.
+# Apply/undo commands: README.md in this folder and ../docs/RESTORE.md
+
+# Jio ads, telemetry and tracking
+com.jio.stbadservice
+com.jio.systemstats
+com.rjil.podlogservice
+com.jio.adc.aka
+com.jio.adc.embedded
+com.jio.bioscopecontentservice
+
+# Background daemons and task killers
+# Note: com.jio.appoptimizer is persistent/privileged on this family and may keep
+# running until reboot even after being marked disabled. Disable is still reversible.
+com.jio.smartmemorymanager
+com.jio.appoptimizer
+com.jio.stb.remotediagnose
+com.jiostb.inactivitytimer
+
+# Store and startup/screensaver extras
+com.jio.store
+com.aksys.jiogamepad
+com.jio.screensaver

@@ -1,0 +1,19 @@
+# Optional disables — ALL LINES ARE COMMENTED OUT ON PURPOSE.
+# Review ../../debloat/README.md, then uncomment ONLY the packages you do not use.
+# Disable only; never uninstall. Undo: pm enable --user 0 <package>.
+
+# Firmware OTA updater — uncomment ONLY if you want to block official updates.
+# Blocking updates can leave security bugs unpatched; updates may also patch the ADB unlock.
+#com.iwedia.httpupdate
+
+# Streaming apps / Jio services (uncomment what you do not use)
+#com.amazon.amazonvideo.livingroom
+#com.jio.stb.bot
+#com.jio.dialserver
+#com.jio.media.jiotvplus
+#com.jio.stb.catv
+
+# Third-party launchers — uncomment ONLY after CleanYourTV is confirmed as Home
+# and you have rebooted and verified Home still lands on CleanYourTV.
+#com.techgenius.tvoslauncher
+#com.spocky.projengmenu

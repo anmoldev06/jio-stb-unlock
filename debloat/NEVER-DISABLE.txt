@@ -1,0 +1,23 @@
+# NEVER disable or uninstall these on a JHSD200 v3 (or any Jio STB using this setup).
+# This is a reference list, NOT an apply file. Keep these enabled.
+# Undo if you disabled one by mistake: adb shell pm enable --user 0 <package>
+
+# Remote / IR / voice input
+com.rjil.jio.stb.commandreceiver
+com.rjil.jiostbsetting
+com.jio.remote.btserver
+com.jio.universalsetup
+com.android.app.jio.voiceassist
+com.rjl.mobileremote.receiver
+
+# TR-069 / ADB persistence (needed for wireless ADB across cold boots)
+insight.tr069.client
+com.jio.tr069client
+
+# Jio login / SSO and TV framework
+com.media.jio.sso.stb
+com.jio.stb.tifextn
+
+# Core Android packages: leave all com.android.* alone
+# Core Iwedia/Android TV services (media, display, tvinput, notifications, etc.):
+# leave alone unless you know exactly what the package does.

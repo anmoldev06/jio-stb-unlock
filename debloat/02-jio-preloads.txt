@@ -1,0 +1,20 @@
+# Jio preloaded apps you may not use (15 packages).
+# Verified present on STB-JHSD200-11.3.24. Review each one first:
+# JioPay, JioCall, JioGames, etc. may be wanted by someone in your home.
+# Disable only; never uninstall. Undo: ../docs/RESTORE.md
+
+com.jio.media.jiobeats
+com.jio.media.jionewsstb
+com.jio.myjiotv
+com.jio.mymusic.app
+com.jio.jiocloudpc
+com.jio.jiopay
+com.jio.jiocall
+com.jio.web
+com.jiostb.jiogames
+com.jio.product.exploremyremote
+com.zee5.aosp
+com.etvwin.androidtv
+com.suntv.sunnxt
+com.hoichoi.mitv
+com.jiostb.fti
