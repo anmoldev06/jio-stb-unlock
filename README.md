@@ -110,7 +110,7 @@ The keylayout we confirmed on this box is `/system/usr/keylayout/Vendor_0509_Pro
 <a name="memory-cleaner"></a>
 ## 🧠 Optional Memory Cleaner
 
-The JHSD200 has 2 GB RAM. The tested [`scripts/full-clean.sh`](scripts/full-clean.sh) closes apps still running after `am kill-all`, then temporarily sets the storage cache reserve to `0`, runs `pm trim-caches`, and restores the setting. In our test, `MemAvailable` went from about **820 MB to 954 MB**, about **3.1 MB** of app cache was purged, and `sys_storage_cache_max_bytes` came back as `null`.
+The JHSD200 has 2 GB RAM. [`scripts/full-clean.sh`](scripts/full-clean.sh) is built from our verified ADB cleanup flow: it closes apps still running after `am kill-all`, then temporarily sets the storage cache reserve to `0`, runs `pm trim-caches`, and restores the setting. In our ADB test, `MemAvailable` went from about **820 MB to 954 MB**, about **3.1 MB** of app cache was purged, and `sys_storage_cache_max_bytes` came back as `null`. The packaged script also passed a mocked check for both `null` and numeric reserve restore paths.
 
 ```bash
 adb push scripts/full-clean.sh /data/local/tmp/full-clean.sh

@@ -5,7 +5,7 @@ The JHSD200 v3 has only **2 GB RAM**. Over time, streaming apps keep large JS/WA
 1. **`am kill-all` did not close the previous app.** YouTube/Cobalt stayed alive and resumed playback instead of restarting fresh. Running `am force-stop <package>` for running recent apps closed them, then `am kill-all` handled the rest.
 2. **`pm trim-caches 999999999999` freed 0 bytes** while the reserved cache limit was larger than the actual app cache. Temporarily setting `sys_storage_cache_max_bytes` to `0` let `installd` purge the caches; the original value was then restored (on this STB it was `null`).
 
-[`scripts/full-clean.sh`](../scripts/full-clean.sh) combines both workarounds. It is **verified over ADB** on the JHSD200 v3 running `STB-JHSD200-11.3.24`.
+[`scripts/full-clean.sh`](../scripts/full-clean.sh) combines both workarounds. Its commands were verified over ADB on the JHSD200 v3 running `STB-JHSD200-11.3.24`; the packaged script also passed a mocked check for restoring both `null` and numeric cache-reserve values. Run it only when the TV is idle.
 
 ## What the script does
 
